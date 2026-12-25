@@ -15,7 +15,7 @@ mod tests;
 
 /// Where the JSON Schema of the output is. It names the main branch, so the link works for every build.
 pub(super) const SCHEMA_URL: &str =
-    "https://raw.githubusercontent.com/alexander-danilenko/shipnotes/master/schema/shipnotes-output.schema.json";
+    "https://raw.githubusercontent.com/alexander-danilenko/shipnotes-rs/master/schema/shipnotes-output.schema.json";
 
 /// Reads the config, git and Jira, writes the notes, and then reports the release gate.
 pub(super) async fn run(

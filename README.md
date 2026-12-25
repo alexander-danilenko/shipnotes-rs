@@ -3,11 +3,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/alexander-danilenko/shipnotes/actions/workflows/checks.yml"><img src="https://img.shields.io/github/actions/workflow/status/alexander-danilenko/shipnotes/checks.yml?branch=master&label=CI&logo=github" alt="CI"></a>
-  <a href="https://codecov.io/gh/alexander-danilenko/shipnotes"><img src="https://img.shields.io/codecov/c/github/alexander-danilenko/shipnotes/master?label=coverage&logo=codecov&logoColor=white" alt="Coverage"></a>
-  <a href="https://github.com/alexander-danilenko/shipnotes/releases/latest"><img src="https://img.shields.io/github/v/release/alexander-danilenko/shipnotes?label=release&logo=github&color=e05d44" alt="Latest release"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/alexander-danilenko/shipnotes?label=license&color=7cb342" alt="License: MIT"></a>
+  <a href="https://github.com/alexander-danilenko/shipnotes-rs/actions/workflows/checks.yml"><img src="https://img.shields.io/github/actions/workflow/status/alexander-danilenko/shipnotes-rs/checks.yml?branch=master&label=CI&logo=github" alt="CI"></a>
+  <a href="https://codecov.io/gh/alexander-danilenko/shipnotes-rs"><img src="https://img.shields.io/codecov/c/github/alexander-danilenko/shipnotes-rs/master?label=coverage&logo=codecov&logoColor=white" alt="Coverage"></a>
+  <a href="https://github.com/alexander-danilenko/shipnotes-rs/releases/latest"><img src="https://img.shields.io/github/v/release/alexander-danilenko/shipnotes-rs?label=release&logo=github&color=e05d44" alt="Latest release"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/alexander-danilenko/shipnotes-rs?label=license&color=7cb342" alt="License: MIT"></a>
 </p>
+
+> [!WARNING]
+> **IN DEVELOPMENT.** This repository has no release yet, and anything can change. To try the current state, run `cargo install --git https://github.com/alexander-danilenko/shipnotes-rs --locked`.
 
 > *Ship notes, not sh\*t notes*: one well-formed release-notes file beats a wall of raw `git log`.
 
@@ -73,7 +76,7 @@ Choose the template that is nearest to how your team writes commits:
 
 ## Install
 
-- **Binary:** download the archive for Linux, macOS or Windows, on x86_64 or arm64, from the [latest release](https://github.com/alexander-danilenko/shipnotes/releases/latest). Extract it and put `shipnotes` on your `PATH`. To verify the download, use the `checksums.txt` file of the release.
+- **Binary:** download the archive for Linux, macOS or Windows, on x86_64 or arm64, from the [latest release](https://github.com/alexander-danilenko/shipnotes-rs/releases/latest). Extract it and put `shipnotes` on your `PATH`. To verify the download, use the `checksums.txt` file of the release.
 - **With [Rust](https://rustup.rs/):** `cargo install shipnotes --locked`
 
 To see the installed version, run `shipnotes --version`.
@@ -353,4 +356,4 @@ shipnotes --format=json -o - | jq '.' | shipnotes render - -o - | gh release cre
 
 `just check` runs every check. The first lines of the [`justfile`](justfile) name the tools that it needs. [`ARCHITECTURE.md`](ARCHITECTURE.md) explains the design, and [`CLAUDE.md`](CLAUDE.md) has the project rules.
 
-shipnotes writes its own release notes: the text of every [GitHub release](https://github.com/alexander-danilenko/shipnotes/releases) comes from this repository's history and config.
+shipnotes writes its own release notes: the text of every [GitHub release](https://github.com/alexander-danilenko/shipnotes-rs/releases) comes from this repository's history and config.

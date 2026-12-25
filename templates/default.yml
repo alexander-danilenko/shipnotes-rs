@@ -1,4 +1,4 @@
-# yaml-language-server: $schema=https://raw.githubusercontent.com/alexander-danilenko/shipnotes/master/schema/shipnotes.schema.json
+# yaml-language-server: $schema=https://raw.githubusercontent.com/alexander-danilenko/shipnotes-rs/master/schema/shipnotes.schema.json
 
 # The built-in defaults of shipnotes, and the reference for every config key.
 # This file is in the binary and is always the lowest layer. A key that is set

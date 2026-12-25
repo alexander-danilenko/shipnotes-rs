@@ -1,11 +1,11 @@
-# yaml-language-server: $schema=https://raw.githubusercontent.com/alexander-danilenko/shipnotes/master/schema/shipnotes.schema.json
+# yaml-language-server: $schema=https://raw.githubusercontent.com/alexander-danilenko/shipnotes-rs/master/schema/shipnotes.schema.json
 
 # The template "example": a demo with most keys filled in. It has env files,
 # groups, rules with many kinds of conditions, Jira, git and GitHub. The other
 # templates are shorter and better to start from.
 #
 # Every key and its default is in the built-in defaults, which this file goes
-# over: https://github.com/alexander-danilenko/shipnotes/blob/master/templates/default.yml
+# over: https://github.com/alexander-danilenko/shipnotes-rs/blob/master/templates/default.yml
 
 env_files:
   - .env.local

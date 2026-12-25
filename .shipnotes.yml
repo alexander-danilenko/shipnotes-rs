@@ -1,4 +1,4 @@
-# yaml-language-server: $schema=https://raw.githubusercontent.com/alexander-danilenko/shipnotes/master/schema/shipnotes.schema.json
+# yaml-language-server: $schema=https://raw.githubusercontent.com/alexander-danilenko/shipnotes-rs/master/schema/shipnotes.schema.json
 
 # The config for the release notes of shipnotes itself. Every commit subject in
 # this repository is release copy. Every key and its default is in

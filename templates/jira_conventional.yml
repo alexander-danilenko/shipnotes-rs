@@ -1,11 +1,11 @@
-# yaml-language-server: $schema=https://raw.githubusercontent.com/alexander-danilenko/shipnotes/master/schema/shipnotes.schema.json
+# yaml-language-server: $schema=https://raw.githubusercontent.com/alexander-danilenko/shipnotes-rs/master/schema/shipnotes.schema.json
 
 # The template "jira_conventional": Conventional Commits with a Jira key in the
 # subject, as in "feat(PROJ-123): add login" or "fix: PROJ-7 nil check". There is
 # one group for each commit type, and each commit is below its tickets.
 #
 # Every key and its default is in the built-in defaults, which this file goes
-# over: https://github.com/alexander-danilenko/shipnotes/blob/master/templates/default.yml
+# over: https://github.com/alexander-danilenko/shipnotes-rs/blob/master/templates/default.yml
 
 # Env files. Their variables join the environment. The first file that sets a
 # variable wins, and a real environment variable wins over every file. A

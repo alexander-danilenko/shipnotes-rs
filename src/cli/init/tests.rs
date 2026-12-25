@@ -57,10 +57,10 @@ fn the_links_name_the_main_branch() {
     for template in Template::value_variants() {
         let config = template.config();
 
-        let schema = "# yaml-language-server: $schema=https://raw.githubusercontent.com/alexander-danilenko/shipnotes/\
-            master/schema/shipnotes.schema.json\n";
+        let schema = "# yaml-language-server: $schema=https://raw.githubusercontent.com/alexander-danilenko/\
+            shipnotes-rs/master/schema/shipnotes.schema.json\n";
         assert!(config.starts_with(schema), "{config}");
-        let defaults = "/alexander-danilenko/shipnotes/blob/master/templates/default.yml\n";
+        let defaults = "/alexander-danilenko/shipnotes-rs/blob/master/templates/default.yml\n";
         assert!(config.contains(defaults), "{config}");
     }
 }

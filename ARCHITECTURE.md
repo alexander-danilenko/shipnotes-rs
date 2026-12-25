@@ -254,7 +254,7 @@ sequenceDiagram
 
 ## 9. Architecture decisions
 
-A number such as (#59) is the GitHub issue with the discussion. The rows describe the current design. An issue can be out of date: when it differs from a row, the row is right.
+A number such as (#59) is an issue with the discussion, in the repository [shipnotes](https://github.com/alexander-danilenko/shipnotes/issues?q=is%3Aissue). The rows describe the current design. An issue can be out of date: when it differs from a row, the row is right.
 
 ### Product and contract
 
