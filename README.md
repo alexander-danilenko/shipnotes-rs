@@ -14,7 +14,7 @@
 `shipnotes` turns your git history into a release-notes file. It reads the commits since your last release and sorts them into the sections you define. Then it writes Markdown in a layout you control, or JSON for other tools. When you turn Jira on, each commit also shows its Jira tickets and their status.
 
 > [!WARNING]
-> **IN DEVELOPMENT.** This repository has no release yet, and anything can change. To try the current state, run `cargo install --git https://github.com/alexander-danilenko/shipnotes-rs --locked`.
+> **IN DEVELOPMENT.** Anything can change between two releases.
 
 ## Why shipnotes
 
